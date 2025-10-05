@@ -1,1 +1,1 @@
-print("Hellow, this will be pushed to github")
+print("Hello, this will be pushed to github")
